@@ -8,8 +8,6 @@
     font-family:'Times New Roman', Times, serif;
 }
 nav{
-  border-bottom: 1px solid gray;
-  background-color: gray;
   padding: 20px;
   margin-left: 25px;
   margin-right: 25px;
@@ -22,9 +20,20 @@ nav{
   flex-direction: row;
   justify-content: space-evenly;
 }
-
-.crumb {
+.nav-link{
+  color: white;
+  background-color: grey;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
   display: inline-block;
+}
+.nav-link:hover,
+nav a.active {
+  color: black;
+  background-color: white;
+  font-weight:bolder;
+  border-radius: 5%;
 }
 img{
     height: 300px;
@@ -37,7 +46,7 @@ img{
     align-items: center;
     justify-content: center;
 }
-.info-photo-section{
+#info-photo-section{
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -74,7 +83,7 @@ button{
     width: 200px;   /* smaller image */
     height: 200px;
   }
-  .info-photo-section {
+  #info-photo-section {
     flex-direction: column-reverse;
     height: auto;
     padding: 40px 20px;
